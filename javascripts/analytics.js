@@ -96,7 +96,7 @@
     var section = sectionOf(a);
     var label = text(a, 80);
 
-    if (href.indexOf('drive.google.com') !== -1) {
+    if (a.hasAttribute('data-resume-link')) {
       track('resume_downloaded', { source: 'footer_link', section: section });
       return;
     }
