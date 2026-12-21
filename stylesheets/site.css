@@ -995,6 +995,14 @@ a:hover {
   padding-top: 0;
 }
 
+#work > .work-item:has(> .work-body[hidden]):has(+ .work-item > .work-body[hidden]) {
+  padding-block-end: 7px;
+}
+
+#work > .work-item:has(> .work-body[hidden]) + .work-item:has(> .work-body[hidden]) {
+  padding-block-start: 7px;
+}
+
 #work > .work-item > h3 {
   position: relative;
 }

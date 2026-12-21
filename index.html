@@ -63,7 +63,7 @@
         }
       });
     </script>
-    <link href="/stylesheets/site.css?v=20261219k" rel="stylesheet" />
+    <link href="/stylesheets/site.css?v=20261219l" rel="stylesheet" />
     <script src="/javascripts/stories.js?v=20260515e" defer></script>
     <script src="/javascripts/analytics.js?v=20261219a" defer></script>
     <script src="/javascripts/site.js?v=20261219d" defer></script>
@@ -129,6 +129,11 @@
                 <path fill="currentColor" d="M22.539 8.242H1.46V5.406h21.08v2.836zM1.46 10.812V24L12 18.11 22.54 24V10.812H1.46zM22.54 0H1.46v2.836h21.08V0z"/>
               </svg>
             </a>
+            <a class="social-link" href="https://www.youtube.com/@sids-pod-craft" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+              <svg class="social-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+                <path fill="currentColor" fill-rule="evenodd" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2C0 8.1 0 12 0 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1c.5-1.9.5-5.8.5-5.8s0-3.9-.5-5.8ZM9.6 15.6v-7.2L15.8 12l-6.2 3.6Z"/>
+              </svg>
+            </a>
           </div>
 
           <div class="email">
@@ -155,7 +160,7 @@
           <a href="Siddharth_Jain_Resume_Dec_2026.pdf" target="_blank" rel="noopener noreferrer" data-resume-link="intro_link">View resume <span aria-hidden="true">↗</span></a>
 
           <section class="section">
-            <h2 class="section-title">Featured</h2>
+            <h2 class="section-title">Featured side quests</h2>
             <ul>
               <li>
                 A <a class="video-link" data-video="hcM5xCPWfbA" href="https://youtu.be/hcM5xCPWfbA" target="_blank" rel="noopener noreferrer">weekly AI coach</a> that diagnoses why I get stuck, not just that I do. <a href="https://github.com/sidjainn/ai-chief-of-staff/blob/main/.claude/skills/weekly-coach/SKILL.md" target="_blank" rel="noopener noreferrer">Open-source skill</a>.
@@ -181,12 +186,13 @@
                   </div>
                 </div>
               </li>
+              <li><a href="https://lnkd.in/p/dkD9Heh3" target="_blank" rel="noopener noreferrer">Endurance athlete</a>. Learning Hindustani vocals.</li>
             </ul>
           </section>
 
           <section class="section" id="work">
             <div class="work-header">
-              <h2 class="section-title">Selected Work</h2>
+              <h2 class="section-title">Selected work</h2>
               <button class="work-toggle" id="work-toggle" type="button" aria-expanded="true" aria-controls="screening-story reliance-story ek-ai-story harappa-story" hidden>Collapse all</button>
             </div>
 
@@ -283,6 +289,10 @@
                 <span class="detail">Goal - help operate at a near-sustainable load towards identified goals. Started off as an accountability partner of sorts, but now it proposes why I am stuck on some things as a hypothesis, designs small experiments against the blocker, tracks which nudges actually got me to act, and reads my energy before setting next week's load. It also helps me outline the focus for the coming week. 3 inputs - annual charter, daily journal, weekly plan. <a href="https://github.com/sidjainn/ai-chief-of-staff/blob/main/.claude/skills/weekly-coach/SKILL.md" target="_blank" rel="noopener noreferrer">Open-source skill</a>. <a data-video="hcM5xCPWfbA" href="https://youtu.be/hcM5xCPWfbA" target="_blank" rel="noopener noreferrer">Video walk-through</a></span>
               </li>
               <li>
+                <span class="lede"><a href="https://sidburger.substack.com/p/ai-evals-hillclimb-practical-intuition" target="_blank" rel="noopener noreferrer">AI evals hillclimb - practical intuition</a> - a hands-on write-up using a resume screener.</span>
+                <span class="detail">I share the dataset and walk through testing prompt changes, catching regressions, and aligning the LLM judge with human experts.</span>
+              </li>
+              <li>
                 <span class="lede">A <a href="https://github.com/sidjainn/ai-chief-of-staff/blob/main/.claude/skills/garmin-monthly-coach/SKILL.md" target="_blank" rel="noopener noreferrer">running coach</a> on my Garmin data - we synthesise high-resolution training data every month into heuristics I can incorporate in training.</span>
                 <span class="detail">I think heuristics are what actually help - VO2 max, lactate threshold, HR drift, training load, Z1 Z2 training are interesting for analysis, but a problem I had was connecting all of these dots together into something actionable. So every scheduled monthly check-in pulls new runs, laps and heart-rate data, compares them against a rolling baseline of the last 4 months, and checks whether I followed the last advice. Then it simplifies all of it into a couple of shifts. Example - only 15% of my running time was easy, so: keep the long run at 145-155 bpm even when it feels too slow. Coaching seems to be the thread across a lot of what I build.</span>
               </li>
@@ -293,10 +303,6 @@
               <li>
                 <span class="lede">A <a href="https://github.com/sidjainn/ai-chief-of-staff/tree/main/.claude/skills/job-research" target="_blank" rel="noopener noreferrer">job researcher</a> for opportunities I choose to pursue</span>
                 <span class="detail">Agents research into the company, role, comp, and interviewers, contrast the opportunity against my interests and background. Everything lands in one composite doc per opportunity: each new conversation, call, or Granola note keeps appending, so the doc holds the whole arc via <a href="https://github.com/sidjainn/ai-chief-of-staff/tree/main/.claude/skills/update-job" target="_blank" rel="noopener noreferrer">job update</a> agent. Complimented by a job-apply agent.</span>
-              </li>
-              <li>
-                <span class="lede"><a href="https://sidburger.substack.com/p/ai-evals-hillclimb-practical-intuition" target="_blank" rel="noopener noreferrer">AI evals hillclimb - practical intuition</a> - a hands-on write-up using a resume screener.</span>
-                <span class="detail">I share the dataset and walk through testing prompt changes, catching regressions, and aligning the LLM judge with human experts.</span>
               </li>
               <li>
                 <span class="lede"><a href="https://visual-alankars-siddharths-projects-71061e6a.vercel.app/" target="_blank" rel="noopener noreferrer">Visual Alankars</a> - I started learning hindustani classical music a bit over a year ago.</span>
@@ -371,13 +377,6 @@
               <li>Part of <a href="https://youtube.com/watch?v=0FGPhyMcAfw" target="_blank" rel="noopener noreferrer">Swadharma</a> team: a self-discovery program for young adults in Auroville</li>
               <li><a href="https://www.youtube.com/@sids-pod-craft" target="_blank" rel="noopener noreferrer">sid's pod craft</a>: long-form conversations with people from diverse crafts</li>
             </ul>
-          </section>
-
-          <section class="section">
-            <h2 class="section-title">Beyond work</h2>
-            <p>
-              Endurance athlete. Learning Hindustani vocals.
-            </p>
           </section>
 
           <div class="section footer-cta">
