@@ -957,7 +957,7 @@ a[data-resume-link="intro_link"] {
   display: inline-block;
   padding: 4px 10px;
   border: 1px solid currentColor;
-  border-radius: 6px;
+  border-radius: 10px;
   color: var(--accent);
   font-weight: 600;
   text-decoration: none;
