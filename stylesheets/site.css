@@ -773,12 +773,21 @@ img.rounded {
 
 /* Skim layer. A visitor who reads only the large lines should still get the
    whole story; the detail underneath is there for the second pass. */
-.lede {
+#how-i-ai .lede {
   display: block;
-  font-size: 17px;
-  line-height: 26px;
+  font-size: 16px;
   font-weight: 600;
+  line-height: 24px;
   margin-bottom: 3px;
+}
+
+#how-i-ai .lede > a {
+  color: var(--accent);
+}
+
+#how-i-ai .lede > a:hover,
+#how-i-ai .lede > a:focus-visible {
+  color: var(--accent-hover);
 }
 
 .detail {
@@ -987,8 +996,11 @@ a:hover {
 }
 
 #work > .work-item {
+  --work-gutter: 20px;
+  display: list-item;
+  list-style: disc outside;
   padding: 18px 0;
-  margin-inline-start: 12px;
+  margin-inline-start: var(--work-gutter);
 }
 
 #work > .work-item:first-of-type {
@@ -1004,40 +1016,26 @@ a:hover {
 }
 
 #work > .work-item > h3 {
-  position: relative;
-}
-
-#work > .work-item > h3::before {
-  content: "";
-  position: absolute;
-  inset-inline-start: -11px;
-  inset-block-start: 10px;
-  inline-size: 4px;
-  block-size: 4px;
-  border-radius: 50%;
-  background: currentColor;
-  pointer-events: none;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
+  margin: 0;
 }
 
 #work > .work-item:last-child {
   padding-bottom: 0;
 }
 
-.work-item h3 {
-  font-size: 17px;
-  line-height: 24px;
-  margin: 0;
-}
-
 .work-story-toggle {
+  position: relative;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 8px;
-  inline-size: calc(100% + 12px);
-  margin-inline-start: -12px;
+  inline-size: calc(100% + var(--work-gutter));
+  margin-inline-start: calc(-1 * var(--work-gutter));
   padding-block: 0;
-  padding-inline: 12px 0;
+  padding-inline: var(--work-gutter) 0;
   border: 0;
   background: transparent;
   color: inherit;
@@ -1067,6 +1065,10 @@ a:hover {
   margin-top: 8px;
 }
 
+#work .work-body p {
+  color: var(--detail);
+}
+
 .work-links {
   display: flex;
   flex-wrap: wrap;
@@ -1090,7 +1092,7 @@ a:hover {
   padding: 0;
   background: transparent;
   border: 0;
-  color: inherit;
+  color: var(--text);
   font: inherit;
   text-decoration: underline dotted var(--accent);
   text-underline-offset: 3px;
