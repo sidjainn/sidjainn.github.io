@@ -781,15 +781,6 @@ img.rounded {
   margin-bottom: 3px;
 }
 
-#how-i-ai .lede > a {
-  color: var(--accent);
-}
-
-#how-i-ai .lede > a:hover,
-#how-i-ai .lede > a:focus-visible {
-  color: var(--accent-hover);
-}
-
 .detail {
   display: block;
   color: var(--detail);
@@ -897,21 +888,21 @@ img.rounded {
   margin-top: 10px;
 }
 
-.stat {
+#how-i-ai .stat {
   display: inline-block;
   padding: 1px 8px;
   border-radius: 999px;
   border: 1px solid var(--border);
-  background: rgba(173, 20, 87, 0.08);
-  color: var(--accent);
+  background: rgba(0, 0, 0, 0.06);
+  color: var(--text);
   font-size: 12px;
   font-weight: 600;
   line-height: 18px;
   white-space: nowrap;
 }
 
-:root[data-theme="dark"] .stat {
-  background: rgba(244, 143, 177, 0.14);
+:root[data-theme="dark"] #how-i-ai .stat {
+  background: rgba(255, 255, 255, 0.08);
 }
 
 .video-link {
@@ -952,16 +943,31 @@ img.rounded {
 }
 
 a {
-  color: var(--accent);
+  color: inherit;
   text-decoration: underline;
   text-decoration-thickness: 1px;
   text-underline-offset: 2px;
 }
 
-a:hover {
+a:where(:hover, :focus-visible) {
+  color: var(--accent);
+}
+
+a[data-resume-link="intro_link"] {
+  display: inline-block;
+  padding: 4px 10px;
+  border: 1px solid currentColor;
+  border-radius: 6px;
+  color: var(--accent);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+a[data-resume-link="intro_link"]:hover {
   color: var(--accent-hover);
 }
 
+a[data-resume-link="intro_link"]:focus-visible,
 .work-toggle:focus-visible,
 .work-story-toggle:focus-visible,
 .work-details summary:focus-visible,
@@ -1094,9 +1100,14 @@ a:hover {
   border: 0;
   color: var(--text);
   font: inherit;
-  text-decoration: underline dotted var(--accent);
+  text-decoration: underline dotted currentColor;
   text-underline-offset: 3px;
   cursor: pointer;
+}
+
+.work-preview-trigger:hover,
+.work-preview-trigger:focus-visible {
+  color: var(--accent);
 }
 
 .work-preview-panel {
