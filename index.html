@@ -5,11 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
     <title>Sid - Founding PM &amp; AI Builder</title>
-    <meta name="description" content="Siddharth Jain — Founding PM and AI builder. 10+ years across product, design, data, and engineering. Currently building an AI recruiter at Expertia AI.">
+    <meta name="description" content="Siddharth Jain, founding PM in Bangalore. 10 years building products at Expertia AI, Harappa, and in Auroville.">
 
     <meta property="og:type" content="website">
     <meta property="og:title" content="Siddharth Jain — Founding PM &amp; AI Builder">
-    <meta property="og:description" content="Founding PM and AI builder. 10+ years across product, design, data, and engineering. Currently at Expertia AI.">
+    <meta property="og:description" content="Founding PM in Bangalore. 10 years building products at Expertia AI, Harappa, and in Auroville.">
     <meta property="og:url" content="https://sidjainn.github.io/">
     <meta property="og:image" content="https://sidjainn.github.io/images/og-thumb.jpg">
     <meta property="og:image:width" content="200">
@@ -63,10 +63,10 @@
         }
       });
     </script>
-    <link href="/stylesheets/site.css?v=20260930a" rel="stylesheet" />
+    <link href="/stylesheets/site.css?v=20261219k" rel="stylesheet" />
     <script src="/javascripts/stories.js?v=20260515e" defer></script>
-    <script src="/javascripts/analytics.js?v=20261215a" defer></script>
-    <script src="/javascripts/site.js?v=20261217a" defer></script>
+    <script src="/javascripts/analytics.js?v=20261219a" defer></script>
+    <script src="/javascripts/site.js?v=20261219d" defer></script>
   </head>
 
   <body>
@@ -145,26 +145,18 @@
         </aside>
 
         <article class="content">
-          <h1 class="heading">
-            <span>Founding PM - </span>
-            <span>Generalist entrepreneurial execution-led ai-native operator</span>
-          </h1>
+          <h1 class="heading">Founding PM - Deciding what’s worth building and chiselling away at the details.</h1>
           <div class="education-line">
             BITS Pilani (2010-14) | Postgrad ML Fellow, Plaksha (2021) | 10+ years
           </div>
-          <p>               
-            Last role - Founding PM building an AI recruiter at <a href="https://expertia.ai/" target="_blank" rel="noopener noreferrer">Expertia AI</a> (pre-Series A), growing the platform from 2M to 30M candidates over 2 years, led enterprise implementation for 500+ recruiters at the Reliance group, winning a successful renewal. 
-          </p>
           <p>
-            Formerly, Senior PM leading the learning outcomes data product for enterprise programs at upGrad's Harappa Education, self-taught software dev at Auroville, and information designer at Mu-Sigma.
+            Hi, I’m sid. I’ve spent 10 years building products at Expertia AI (hiring), upGrad’s Harappa (learning), and in Auroville (community software). I’m based in Bangalore and looking to join a <a href="#shape-of-work">small, early-stage AI team</a>.
           </p>
+          <a href="Siddharth_Jain_Resume_Dec_2026.pdf" target="_blank" rel="noopener noreferrer" data-resume-link="intro_link">View resume <span aria-hidden="true">↗</span></a>
 
           <section class="section">
             <h2 class="section-title">Featured</h2>
             <ul>
-              <li>
-                Building <a href="https://silent-mind.com/" target="_blank" rel="noopener noreferrer">Ek-ai</a> as a side venture - a proactive agent that tells WhatsApp-heavy business operators the top-3 revenue-related things that matter today like an EA.
-              </li>
               <li>
                 A <a class="video-link" data-video="hcM5xCPWfbA" href="https://youtu.be/hcM5xCPWfbA" target="_blank" rel="noopener noreferrer">weekly AI coach</a> that diagnoses why I get stuck, not just that I do. <a href="https://github.com/sidjainn/ai-chief-of-staff/blob/main/.claude/skills/weekly-coach/SKILL.md" target="_blank" rel="noopener noreferrer">Open-source skill</a>.
               </li>
@@ -192,32 +184,99 @@
             </ul>
           </section>
 
-          <section class="section">
-            <h2 class="section-title">Selected impact from last role</h2>
-            <ul>
-              <li>Scaled from <strong>2M to 30M candidates</strong> in ~2 years at Expertia.</li>
-              <li>
-                Led enterprise implementation for <strong>500+ recruiters at Reliance</strong> with a successful renewal. Also,
-                <span class="sticky-tooltip" tabindex="0">
-                  highly sticky.
-                  <span class="sticky-tooltip__content">
-                    <span class="sticky-tooltip__meta">Jul 2025: avg WAUs 86.2, MAUs 142.</span>
-                    <img src="images/stickiness.webp" alt="WAUs and MAUs chart for Jul 2025" class="sticky-tooltip__image" loading="lazy" decoding="async" width="680" height="423" />
-                    <a href="images/stickiness.png" target="_blank" rel="noopener noreferrer">View zoomed-in visual</a>
+          <section class="section" id="work">
+            <div class="work-header">
+              <h2 class="section-title">Selected Work</h2>
+              <button class="work-toggle" id="work-toggle" type="button" aria-expanded="true" aria-controls="screening-story reliance-story ek-ai-story harappa-story" hidden>Collapse all</button>
+            </div>
+
+            <article class="work-item">
+              <h3><button class="work-story-toggle" type="button" aria-expanded="true" aria-controls="screening-story" disabled>Rethinking candidate screening at Expertia AI</button></h3>
+              <div class="work-body" id="screening-story">
+                <p>At Expertia AI, I noticed recruiters kept shortlisting candidates our AI had ranked low. What we found is that the score told them where a candidate ranked, but not why.</p>
+                <p>So instead of asking recruiters to trust a score, we let them define what mattered for each role. The AI showed which criteria were met, which weren’t, and where there wasn’t enough evidence, with
+                  <span class="work-preview">
+                    <button class="work-preview-trigger" type="button" aria-label="a reason recruiters could check, show Expertia screening evidence" aria-expanded="false" aria-controls="screening-preview">a reason recruiters could check</button>
+                    <span class="work-preview-panel work-preview-panel--screening" id="screening-preview" hidden>
+                      <a href="images/screening.webp" target="_blank" rel="noopener noreferrer" aria-label="Open full-size Expertia screening criteria">
+                        <img src="images/screening.webp" alt="Required and optional screening criteria in Expertia" width="486" height="386" loading="lazy" decoding="async" />
+                      </a>
+                      <a href="images/evidence.webp" target="_blank" rel="noopener noreferrer" aria-label="Open full-size Expertia assessment evidence">
+                        <img src="images/evidence.webp" alt="Expertia’s reasoning for one candidate assessment" width="144" height="254" loading="lazy" decoding="async" />
+                      </a>
+                    </span>
                   </span>
-                </span>
-              </li>
-              <li><strong>Shipped AI features</strong> across <a href="https://youtu.be/chn3Y4s31lU" target="_blank" rel="noopener noreferrer">voice calling</a>, resume screening, agentic chat with candidate profile, and interview assistance.</li>
-              <li>Built growth and GTM systems from scratch: analytics, activation, CRM, and ads (<strong>100K+ USD topline contribution</strong>).</li>
-            </ul>
+                  against the resume. After rollout, the share of viewed profiles that recruiters shortlisted rose from 10% to 15%.</p>
+                <details class="work-details">
+                  <summary>How we grew Expertia</summary>
+                  <p>I co-managed Expertia’s sourcing partnerships and helped grow them, playing a key role in our work with Naukri and LinkedIn. Across 35 partners, we grew the candidate base from 2M to 30M in about two years.</p>
+                  <p>I also built out self-serve growth from scratch: product analytics, CRM, and activation campaigns. I led the implementation of Google Ads on the platform to monetise impressions, generating $100K in revenue.</p>
+                </details>
+              </div>
+            </article>
+
+            <article class="work-item">
+              <h3><button class="work-story-toggle" type="button" aria-expanded="true" aria-controls="reliance-story" disabled>Taking Expertia AI live at Reliance</button></h3>
+              <div class="work-body" id="reliance-story">
+                <p>I led the Reliance rollout through renewal, working with recruiting teams to understand how they hired, get the integrations in place, and train them on the new workflow. I worked with Reliance leadership to review adoption and hiring outcomes while building demos that shaped how AI could support their hiring teams and what the next workflow could look like. We onboarded 500+ recruiters across Reliance Group companies. In July 2025, about
+                  <span class="work-preview">
+                    <button class="work-preview-trigger" type="button" aria-label="60%, show recruiter usage chart" aria-expanded="false" aria-controls="reliance-preview">60%</button>
+                    <span class="work-preview-panel" id="reliance-preview" hidden>
+                      <a href="images/stickiness.png" target="_blank" rel="noopener noreferrer" aria-label="Open full-size recruiter usage chart">
+                        <img src="images/stickiness.webp" alt="Weekly and monthly active Reliance recruiters in July 2025" width="680" height="423" loading="lazy" decoding="async" />
+                      </a>
+                    </span>
+                  </span>
+                  of that month’s active recruiters used Expertia in a typical week.</p>
+                <div class="work-links">
+                  <h4>Expertia demos</h4>
+                  <a class="video-link" data-video="chn3Y4s31lU" href="https://youtu.be/chn3Y4s31lU" target="_blank" rel="noopener noreferrer">AI phone screener</a>
+                  <a class="video-link" data-video="UYZ4J2rB2Ho" href="https://youtu.be/UYZ4J2rB2Ho" target="_blank" rel="noopener noreferrer">Chat with a candidate profile</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="work-item">
+              <h3><button class="work-story-toggle" type="button" aria-expanded="true" aria-controls="ek-ai-story" disabled>Why I shut down Ek-ai</button></h3>
+              <div class="work-body" id="ek-ai-story">
+                <p>I co-founded <a href="https://silent-mind.com/" target="_blank" rel="noopener noreferrer">Ek-ai</a> and built a revenue triage agent for businesses that rely heavily on WhatsApp. Every morning, it
+                  <span class="work-preview">
+                    <button class="work-preview-trigger" type="button" aria-label="emailed, show an illustrative example" aria-expanded="false" aria-controls="ek-ai-preview">emailed</button>
+                    <span class="work-preview-panel work-preview-panel--email" id="ek-ai-preview" hidden>
+                      <a href="images/ek-ai-morning-brief.svg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size redacted Ek-ai email">
+                        <img src="images/ek-ai-morning-brief.svg" alt="Redacted Ek-ai morning email with five priorities, a wildcard and three drafts" width="1280" height="700" loading="lazy" decoding="async" />
+                      </a>
+                    </span>
+                  </span>
+                  owners the key items worth acting on, like an unanswered enquiry or a pending payment, with drafted follow-ups.</p>
+                <p>I piloted it with five business owners among friends and family. They used it, but I did not find the willingness to pay, so I shut it down.</p>
+              </div>
+            </article>
+
+            <article class="work-item">
+              <h3><button class="work-story-toggle" type="button" aria-expanded="true" aria-controls="harappa-story" disabled>Productising learning outcomes at Harappa</button></h3>
+              <div class="work-body" id="harappa-story">
+                <p>At upGrad’s Harappa, our customer success team spent hours putting together learning reports by hand. Clients wanted answers to two questions: Who needs help? And what is the programme doing for their teams? I built a
+                  <span class="work-preview">
+                    <button class="work-preview-trigger" type="button" aria-label="live dashboard, show Harappa Learning Insights" aria-expanded="false" aria-controls="harappa-preview">live dashboard</button>
+                    <span class="work-preview-panel" id="harappa-preview" hidden>
+                      <a href="images/harappa.webp" target="_blank" rel="noopener noreferrer" aria-label="Open full-size Harappa Learning Insights dashboard">
+                        <img src="images/harappa.webp" alt="Harappa Learning Insights showing engagement, knowledge retention and learner feedback" width="1120" height="625" loading="lazy" decoding="async" />
+                      </a>
+                    </span>
+                  </span>
+                  so they could see who was falling behind while the programme was still running. It freed up 40+ hours a week for the team.</p>
+                <p>Also built at Harappa: With two interns, I built a <a href="https://www.linkedin.com/posts/siddharth-j_along-with-devashree-and-rishi-the-two-data-activity-6946808937480343552-Z37T" target="_blank" rel="noopener noreferrer">prototype</a> that translated and lip-synced learning videos.</p>
+              </div>
+            </article>
           </section>
 
           <section class="section" id="how-i-ai">
             <h2 class="section-title">How I AI</h2>
             <ul class="skim-list">
               <li>
-                <span class="lede">Building <a href="https://silent-mind.com/" target="_blank" rel="noopener noreferrer">Ek-ai</a> - a proactive agent that triages revenue-related items for Whatsapp-heavy business operators.</span>
-                <span class="detail">Proactive with on-device long-term memory management. Things fall through the cracks while operating a business via Whatsapp: inquiries, pending payments, follow-ups, etc. Data stays private. Currently piloting with friends and family.</span>
+                <span class="lede">Built <a href="https://silent-mind.com/" target="_blank" rel="noopener noreferrer">Ek-ai</a>, a proactive agent that picked out conversations with money at stake for businesses that run on WhatsApp.</span>
+                <span class="detail">It used on-device memory to keep track of enquiries, pending payments and follow-ups. I piloted it with friends and family.</span>
               </li>
               <li>
                 <span class="lede">Built a <a class="video-link" data-video="hcM5xCPWfbA" href="https://youtu.be/hcM5xCPWfbA" target="_blank" rel="noopener noreferrer">weekly AI coach</a> that diagnoses why I get stuck, not just that I do. <span class="stat">25+ weeks in</span></span>

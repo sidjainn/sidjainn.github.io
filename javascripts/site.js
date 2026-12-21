@@ -554,6 +554,107 @@
   window.addEventListener('resize', hide);
 })();
 
+(function () {
+  document.querySelectorAll('.work-preview').forEach(function (preview) {
+    var trigger = preview.querySelector('.work-preview-trigger');
+    var panel = document.getElementById(trigger.getAttribute('aria-controls'));
+    var pinned = false;
+
+    function place() {
+      if (panel.hidden) return;
+      var rect = trigger.getBoundingClientRect();
+      var left = Math.max(12, Math.min(rect.left, window.innerWidth - panel.offsetWidth - 12));
+      var above = rect.top - panel.offsetHeight;
+      var below = window.innerHeight - rect.bottom - 12;
+      var top = above >= 12 || rect.top > below ? above : rect.bottom;
+      top = Math.max(12, Math.min(top, window.innerHeight - panel.offsetHeight - 12));
+      panel.style.setProperty('--work-preview-top', top + 'px');
+      panel.style.setProperty('--work-preview-left', left + 'px');
+    }
+
+    function open() {
+      panel.hidden = false;
+      trigger.setAttribute('aria-expanded', 'true');
+      place();
+    }
+
+    function close() {
+      panel.hidden = true;
+      trigger.setAttribute('aria-expanded', 'false');
+      pinned = false;
+    }
+
+    preview.addEventListener('pointerenter', function (event) {
+      if (event.pointerType === 'mouse') open();
+    });
+    preview.addEventListener('pointerleave', function (event) {
+      if (event.pointerType === 'mouse' && !pinned && !preview.contains(document.activeElement)) close();
+    });
+    trigger.addEventListener('focus', function () {
+      if (trigger.matches(':focus-visible')) open();
+    });
+    preview.addEventListener('focusout', function (event) {
+      if (!preview.contains(event.relatedTarget)) close();
+    });
+    trigger.addEventListener('click', function () {
+      if (pinned) {
+        close();
+      } else {
+        pinned = true;
+        open();
+      }
+    });
+    document.addEventListener('pointerdown', function (event) {
+      if (!panel.hidden && !preview.contains(event.target)) close();
+    });
+    document.addEventListener('keydown', function (event) {
+      if (panel.hidden || event.key !== 'Escape') return;
+      if (panel.contains(document.activeElement)) trigger.focus();
+      close();
+    });
+    window.addEventListener('resize', place);
+    window.addEventListener('scroll', place, { passive: true });
+  });
+})();
+
+(function () {
+  var toggle = document.getElementById('work-toggle');
+  if (!toggle) return;
+
+  var rows = Array.from(document.querySelectorAll('#work .work-story-toggle'));
+
+  function isExpanded(row) {
+    return row.getAttribute('aria-expanded') === 'true';
+  }
+
+  function setExpanded(row, expand) {
+    document.getElementById(row.getAttribute('aria-controls')).hidden = !expand;
+    row.setAttribute('aria-expanded', String(expand));
+  }
+
+  function syncToggle() {
+    var allExpanded = rows.every(isExpanded);
+    toggle.setAttribute('aria-expanded', String(allExpanded));
+    toggle.textContent = allExpanded ? 'Collapse all' : 'Expand all';
+  }
+
+  rows.forEach(function (row) {
+    row.addEventListener('click', function () {
+      setExpanded(row, !isExpanded(row));
+      syncToggle();
+    });
+    setExpanded(row, false);
+    row.disabled = false;
+  });
+  toggle.addEventListener('click', function () {
+    var expand = !rows.every(isExpanded);
+    rows.forEach(function (row) { setExpanded(row, expand); });
+    syncToggle();
+  });
+  syncToggle();
+  toggle.hidden = false;
+})();
+
 /* Shareable links. #how-i-ai and #shape-of-work scroll on their own.
    #resume downloads the PDF and leaves the visitor on the homepage. */
 (function () {

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 700" width="1280" height="700" role="img" aria-labelledby="title">
+  <title id="title">Redacted Ek-ai morning email example</title>
+  <style>
+    text { fill: #000; font: 12px system-ui, sans-serif; }
+    .heading { font-size: 18px; font-weight: 700; }
+    .strong { font-weight: 700; }
+    .note { fill: #555; font-size: 11px; }
+    .label { fill: #0000ee; text-decoration: underline; }
+  </style>
+  <defs>
+    <g id="priority-controls">
+      <text x="86" y="0">✅ <tspan class="label">I did this</tspan> · 🚫 <tspan class="label">Not a priority</tspan></text>
+    </g>
+  </defs>
+  <rect width="1280" height="700" fill="#fff"/>
+
+  <text class="heading" x="48" y="40">🎯 Today's top</text>
+
+  <text x="65" y="70">1.</text>
+  <text x="86" y="70"><tspan class="strong">3:15pm - call Maya at Westmere Fitness.</tspan> You moved it from 3pm to 3:15 yesterday morning. She hasn’t confirmed yet. Check with her before lunch.</text>
+  <use href="#priority-controls" y="92"/>
+
+  <text x="65" y="120">2.</text>
+  <text x="86" y="120"><tspan class="strong">Write Ellie’s Alder Glen proposal and send a retreat landing page link.</tspan> You promised both on Wednesday’s call. The proposal is due Friday.</text>
+  <use href="#priority-controls" y="142"/>
+  <text class="note" x="86" y="159">No draft. I don't know which landing page you want to send.</text>
+
+  <text x="65" y="187">3.</text>
+  <text x="86" y="187"><tspan class="strong">Send Leah a photo.</tspan> She wants to post a note that welcomes you as lead instructor. She asked on Wednesday afternoon and is still waiting.</text>
+  <use href="#priority-controls" y="209"/>
+
+  <text x="65" y="237">4.</text>
+  <text x="86" y="237"><tspan class="strong">Chase Nina at Northline Telecom.</tspan> She said she could go ahead with your application around Thursday. Nothing yet. Your Todoist follow-up is due today.</text>
+  <use href="#priority-controls" y="259"/>
+
+  <text x="65" y="287">5.</text>
+  <text x="86" y="287"><tspan class="strong">Set the order for passing the flowers in the group video.</tspan> Jules wants it filmed by Thursday so she can edit for next week’s post.</text>
+  <use href="#priority-controls" y="309"/>
+  <text class="note" x="86" y="326">No draft. Only you can decide who passes to whom.</text>
+
+  <text class="note" x="48" y="354">These ✅ / 🚫 taps auto-clear from your inbox on the next brief run.</text>
+
+  <text class="heading" x="48" y="398">🧠 Wildcard</text>
+  <text x="48" y="423">Leah is about to welcome you as lead instructor in front of the whole Cedarline Active team. Your Cedarline Active branding proposal has not moved in over two months.</text>
+  <text x="48" y="441">Send it the same week as her post, while your name is fresh for them.</text>
+
+  <text class="heading" x="48" y="477">✍️ Drafts</text>
+
+  <text x="65" y="502">1.</text>
+  <text class="strong" x="86" y="502">Maya (Westmere Fitness) - today's call (from item 1)</text>
+  <text x="86" y="520">Hi Maya, just checking we're still on for 3:15 today? 🙏</text>
+  <text class="label" x="86" y="538">→ Open in WhatsApp</text>
+
+  <text x="65" y="559">2.</text>
+  <text class="strong" x="86" y="559">Leah - lead instructor photo (from item 3)</text>
+  <text x="86" y="577">Hi Leah, here's a photo for the note. Thank you for the welcome ✨</text>
+  <text class="note" x="86" y="595">Attach the photo before you send.</text>
+  <text class="label" x="86" y="613">→ Open in WhatsApp</text>
+
+  <text x="65" y="634">3.</text>
+  <text class="strong" x="86" y="634">Nina (Northline Telecom) - application (from item 4)</text>
+  <text x="86" y="652">Hi Nina, hope your recent move went well. Are you able to go ahead with my application this week?</text>
+  <text class="label" x="86" y="670">→ Open in WhatsApp</text>
+</svg>
